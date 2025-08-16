@@ -1,0 +1,11 @@
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "Esta es otra nueva nota añadida desde rest client"
+}
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
